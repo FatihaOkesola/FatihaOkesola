@@ -23,15 +23,20 @@ thinking those roles require.
 - **Python EDA** → Visualizations & pattern validation — [repo](https://github.com/FatihaOkesola/UAE_Fraud_EDA_Analysis)
 - **ML Classification** → Supervised classification & model comparison — [repo](https://github.com/FatihaOkesola/UAE_Fraud_ML_Classification)
 
+**Customer Churn and Revenue Retention Analysis** ✅
+- **Python** → Churn and revenue analysis with hypothesis testing and logistic regression — [repo](https://github.com/FatihaOkesola/telco-churn-revenue-analysis)
+
 **The PepsiCo Financial Analysis Series** 🔄
 - **Four-part applied finance project** → FSA, Corporate Finance, Equity Valuation, Investment Recommendation — [repo](https://github.com/FatihaOkesola/pepsico-financial-analysis)
+
 ---
 
 ## Tools & Skills
 **Currently using:** Python · pandas · matplotlib · seaborn · scikit-learn · 
-imbalanced-learn · statsmodels · Streamlit · Excel · PostgreSQL · SQL
+imbalanced-learn · statsmodels · SciPy · Streamlit · Excel · PostgreSQL · SQL
 
 **In progress:** Power BI · Tableau
+
 ---
 
 ## What I'm Building Toward
@@ -44,5 +49,5 @@ payments, manufacturing, and retail.
 
 ## Connect With Me
 
-[LinkedIn]([www.linkedin.com/in/fatiha-okesola])
+[LinkedIn](https://www.linkedin.com/in/fatiha-okesola)
 
