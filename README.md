@@ -26,8 +26,11 @@ thinking those roles require.
 **Customer Churn and Revenue Retention Analysis** ✅
 - **Python** → Churn and revenue analysis with hypothesis testing and logistic regression — [repo](https://github.com/FatihaOkesola/telco-churn-revenue-analysis)
 
-**The PepsiCo Financial Analysis Series** 🔄
-- **Four-part applied finance project** → FSA, Corporate Finance, Equity Valuation, Investment Recommendation — [repo](https://github.com/FatihaOkesola/pepsico-financial-analysis)
+**PepsiCo Financial Statement and Earnings Quality Analysis** ✅
+- **Python & Excel** → Profitability drivers, earnings quality and credit capacity across FY2017 to FY2025, validated against SEC filings, with an Excel model and written report — [repo](https://github.com/FatihaOkesola/pepsico-financial-analysis)
+
+**Kettlerock Value Stores** 🔄
+- **Python & Excel** → Strategic finance analysis series on a synthetic Canadian value retailer calibrated to public filings; dataset built, analysis in progress — [repo](https://github.com/FatihaOkesola/kettlerock-value-stores)
 
 ---
 
@@ -36,6 +39,8 @@ thinking those roles require.
 imbalanced-learn · statsmodels · SciPy · Streamlit · Excel · PostgreSQL · SQL
 
 **In progress:** Power BI · Tableau
+
+**Certifications:** Google Data Analytics Certificate · NetSuite Financial Associate · NetSuite BI & Reporting Associate · Power BI PL-300 (in progress)
 
 ---
 
@@ -50,4 +55,3 @@ payments, manufacturing, and retail.
 ## Connect With Me
 
 [LinkedIn](https://www.linkedin.com/in/fatiha-okesola)
-
